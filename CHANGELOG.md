@@ -1,3 +1,7 @@
+## 19/10/2026
+
+- Added sorting by ward to todo list
+
 ## 7/10/2026
 
 - Fixed number inputs not working in calculators

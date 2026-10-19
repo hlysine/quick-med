@@ -98,7 +98,7 @@ const URGENCY_LABEL: Record<Urgency, string> = {
   low: 'Low',
 };
 
-type SortMode = 'entry' | 'urgency';
+type SortMode = 'entry' | 'urgency' | 'ward';
 
 function sortTodos(todos: TodoItem[], sort: SortMode): TodoItem[] {
   return [...todos].sort((a, b) => {
@@ -109,6 +109,11 @@ function sortTodos(todos: TodoItem[], sort: SortMode): TodoItem[] {
     }
     if (sort === 'entry') {
       return a.createdAt - b.createdAt;
+    }
+    if (sort === 'ward') {
+      const aWard = a.text.split(' ')[0].toLowerCase();
+      const bWard = b.text.split(' ')[0].toLowerCase();
+      if (aWard !== bWard) return aWard.localeCompare(bWard);
     }
     const urgencyDiff = URGENCY_ORDER[a.urgency] - URGENCY_ORDER[b.urgency];
     return urgencyDiff !== 0 ? urgencyDiff : a.text.localeCompare(b.text);
@@ -543,7 +548,7 @@ function TodoPage() {
       {/* Controls row */}
       <div className="flex items-center justify-between px-2 py-1 bg-base-100 border-b border-base-300">
         <div className="flex gap-1">
-          {(['entry', 'urgency'] as SortMode[]).map(mode => (
+          {(['entry', 'urgency', 'ward'] as SortMode[]).map(mode => (
             <button
               key={mode}
               type="button"
@@ -556,7 +561,11 @@ function TodoPage() {
                 resort(todos, mode);
               }}
             >
-              {mode === 'entry' ? 'By time' : 'By urgency'}
+              {mode === 'entry'
+                ? 'By time'
+                : mode === 'ward'
+                  ? 'By ward'
+                  : 'By urgency'}
             </button>
           ))}
         </div>
