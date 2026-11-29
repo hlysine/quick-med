@@ -70,6 +70,10 @@ keywords:
 
 - For spontaneous breathing trials
 
+## Waveforms
+
+![Ventilator waveforms](/assets/ventilator-waveforms.png)
+
 ## Post-intubation care
 
 - Daily chest X-ray for tube placement
