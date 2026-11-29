@@ -29,6 +29,47 @@ keywords:
   - PEEP: 5-10 cmH2O
   - FiO2: 0.3-1.0
 
+## Ventilator modes
+
+### Continuous mandatory ventilation (CMV)
+
+- All breaths are mandatory machine breaths
+- Ignore patient effort
+- Can be VC or PC
+
+### Assist control (AC)
+
+- Mandatory machine breaths or patient-triggered machine breaths
+- Can be VC or PC
+
+### Synchronized intermittent mandatory ventilation (SIMV)
+
+- Mandatory machine breaths or patient-triggered own breaths
+- Machine breaths are synchronized with patient effort
+  - "Weaning mode"
+- Can be VC or PC
+
+### Pressure-regulated volume control (PRVC)
+
+- Pressure control with a set tidal volume
+- Machine titrates pressure to achieve set tidal volume
+
+### Airway pressure release ventilation (APRV)
+
+- Salvage mode for refractory hypoxemia
+- Inverse ratio ventilation (I:E > 1:1)
+  - Like CPAP with release breaths
+- Set Time high and Time low
+  - Time high: 4-6 seconds
+  - Time low: 0.5-1 second
+- Set P high and P low
+  - P high: 20-30 cmH2O
+  - P low: 0-5 cmH2O
+
+### CPAP/PS
+
+- For spontaneous breathing trials
+
 ## Post-intubation care
 
 - Daily chest X-ray for tube placement
