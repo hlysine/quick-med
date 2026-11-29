@@ -13,6 +13,71 @@
     "key": "david"
   },
   {
+    "title": "Analgesia",
+    "section": "ICU",
+    "keywords": [
+      "fentanyl",
+      "dilaudid / hydromorphone",
+      "morphine"
+    ],
+    "patterns": [],
+    "key": "analgesia"
+  },
+  {
+    "title": "Invasive Ventilation",
+    "section": "ICU",
+    "keywords": [
+      "intubation",
+      "VC",
+      "PC",
+      "PEEP",
+      "SIMV",
+      "PRVC"
+    ],
+    "patterns": [],
+    "key": "invasive-ventilation"
+  },
+  {
+    "title": "Paralysis",
+    "section": "ICU",
+    "keywords": [
+      "cisatracurium",
+      "rocuronium",
+      "vecuronium"
+    ],
+    "patterns": [],
+    "key": "paralysis"
+  },
+  {
+    "title": "Sedation",
+    "section": "ICU",
+    "keywords": [
+      "propofol",
+      "dexmedetomidine",
+      "midazolam",
+      "ketamine"
+    ],
+    "patterns": [],
+    "key": "sedation"
+  },
+  {
+    "title": "Vasopressors",
+    "section": "ICU",
+    "keywords": [
+      "noradrenaline",
+      "adrenaline",
+      "dopamine",
+      "vasopressin",
+      "phenylephrine",
+      "dobutamine",
+      "milrinone",
+      "angiotensin II",
+      "methylene blue"
+    ],
+    "patterns": [],
+    "key": "vasopressors"
+  },
+  {
     "title": "Adult bradycardia with pulse",
     "section": "Resuscitation",
     "keywords": [
